@@ -6,7 +6,7 @@
 - **MSSV**: `2A202604110`
 - **Link repo và commit code**:
   - Repo: `https://github.com/Hungnd1208/K5-L3B-Track3-Day18-NguyenDuyHung-2A202604110-MemorySystems4Agent`
-  - Nhánh: `main` (commit nền starter: `fab9df1fdb1654067011e421e7fe56078792d5dc`; cập nhật mã commit nộp bài sau khi commit hoàn tất)
+  - Nhánh: `main` (commit nền starter: `fab9df1fdb1654067011e421e7fe56078792d5dc`; commit code & log đã chạy kiểm chứng: `63a194f`)
 - **Môi trường và lệnh cài đặt / chạy**:
   - Hệ điều hành: Windows (PowerShell), Python `3.12.10`
   - Môi trường offline bắt buộc (`.venv`):
