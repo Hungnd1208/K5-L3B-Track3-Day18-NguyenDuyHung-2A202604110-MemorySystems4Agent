@@ -1,0 +1,4 @@
+﻿LIVE_CONFIG: True gemini gemini-3.5-flash-lite
+[Baseline Live - thread mới] {'response': 'Trong phiên trò chuyện này, bạn chưa cung cấp thông tin về tên và địa điểm của mình, nên mình chưa biết.', 'prompt_tokens': 51, 'mode': 'live'}
+[Advanced Live - thread mới] {'response': 'Chào Minh Quân, bạn tên là Minh Quân và hiện tại đang ở Đà Nẵng.', 'prompt_tokens': 467, 'mode': 'live'}
+[Advanced Offline - thread mới] {'response': '- Tên: Minh Quân\n- Nơi ở hiện tại: Đà Nẵng', 'prompt_tokens': 59, 'mode': 'offline'}
